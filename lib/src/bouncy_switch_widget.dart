@@ -39,13 +39,13 @@ class BouncySwitch extends StatefulWidget {
   /// Dot Color
   final Color? dotColor;
 
-  const BouncySwitch({
+   const BouncySwitch({
     super.key,
     required this.value,
     required this.onChanged,
     this.duration = const Duration(milliseconds: 370),
-    this.activeColor = Colors.green,
-    this.inactiveColor = Colors.red,
+    this.activeColor = Colors.purpleAccent,
+    this.inactiveColor = Colors.grey,
     this.width = 110,
     this.height = 50,
     this.boxShadow,
